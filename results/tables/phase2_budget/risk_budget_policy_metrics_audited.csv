@@ -1,0 +1,5 @@
+policy,n_batches,mean_tasks_admitted,mean_tasks_refused,mean_tasks_waited,mean_actual_risk_per_batch,mean_budget_overrun_usd,budget_overrun_batches,mean_locked_capital_per_batch,mean_uncertain_reserve,mean_duplicate_overcount
+dynamic_reservation_scheduler,1000,4.339,3.661,1.339,6.1812108,0.5184691,496,52.96,0.9843443999999999,0.0
+no_cumulative_budget,1000,8.0,0.0,0.0,11.9965564,5.9971029,999,96.44,1.8635036,10.816431099999999
+reject_group_if_over_budget,1000,0.0,8.0,0.0,0.0,0.0,0,0.0,0.0,0.0
+static_cumulative,1000,2.758,5.242,0.0,3.6145167000000002,0.0529947,68,35.02,0.5725841,2.1664094

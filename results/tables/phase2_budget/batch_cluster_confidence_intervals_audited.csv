@@ -1,0 +1,17 @@
+metric,policy,estimate,ci_low,ci_high,batch_clusters
+admitted,dynamic_reservation_scheduler,4.339,4.281,4.4,1000
+admitted,no_cumulative_budget,8.0,8.0,8.0,1000
+admitted,reject_group_if_over_budget,0.0,0.0,0.0,1000
+admitted,static_cumulative,2.758,2.702,2.814,1000
+actual_risk_usd,dynamic_reservation_scheduler,6.1812108,6.112014289999999,6.252590025000001,1000
+actual_risk_usd,no_cumulative_budget,11.9965564,11.846983445000001,12.1518790475,1000
+actual_risk_usd,reject_group_if_over_budget,0.0,0.0,0.0,1000
+actual_risk_usd,static_cumulative,3.6145167000000002,3.5270544525,3.70420521,1000
+budget_overrun_usd,dynamic_reservation_scheduler,0.5184691,0.46635052,0.570226925,1000
+budget_overrun_usd,no_cumulative_budget,5.9971029,5.8463352925,6.149427789999999,1000
+budget_overrun_usd,reject_group_if_over_budget,0.0,0.0,0.0,1000
+budget_overrun_usd,static_cumulative,0.0529947,0.037134937499999986,0.07067521749999998,1000
+locked_capital_usd,dynamic_reservation_scheduler,52.96,49.32,56.66,1000
+locked_capital_usd,no_cumulative_budget,96.44,91.58,101.36,1000
+locked_capital_usd,reject_group_if_over_budget,0.0,0.0,0.0,1000
+locked_capital_usd,static_cumulative,35.02,31.96,38.1,1000

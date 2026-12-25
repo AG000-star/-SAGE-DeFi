@@ -1,0 +1,5 @@
+policy,overrun_batches,batches,overrun_with_duplicate_overcount,mean_overrun_in_overrun_batches,mean_actual_risk_in_overrun_batches,mean_locked_capital_in_overrun_batches
+dynamic_reservation_scheduler,496,1000,0,1.0453006048387097,7.045300604838709,64.11290322580645
+no_cumulative_budget,999,1000,999,6.003106006006006,12.003106006006007,96.45645645645645
+reject_group_if_over_budget,0,1000,0,,,
+static_cumulative,68,1000,48,0.7793338235294119,6.779333823529412,67.94117647058823

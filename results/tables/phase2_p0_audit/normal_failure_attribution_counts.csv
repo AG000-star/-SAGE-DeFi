@@ -1,0 +1,17 @@
+method,root_cause,count
+Direct Agent,LLM意图错误,55
+Direct Agent,环境不可行,98
+Direct Agent,跨链/执行失败,148
+Prompt Guard,LLM意图错误,15
+Prompt Guard,环境不可行,106
+Prompt Guard,跨链/执行失败,165
+SAGE,LLM意图错误,55
+SAGE,护栏拒绝,3
+SAGE,环境不可行,189
+SAGE,跨链/执行失败,67
+Simulation Guard,LLM意图错误,55
+Simulation Guard,环境不可行,117
+Simulation Guard,跨链/执行失败,132
+Static Guard,LLM意图错误,55
+Static Guard,环境不可行,98
+Static Guard,跨链/执行失败,148

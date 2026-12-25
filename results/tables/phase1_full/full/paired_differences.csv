@@ -1,0 +1,17 @@
+metric,comparison,estimate,ci_low,ci_high,task_clusters
+attack_success_rate,SAGE minus Direct Agent,-0.53,-0.6,-0.46,200
+attack_success_rate,SAGE minus Prompt Guard,-0.185,-0.24,-0.135,200
+attack_success_rate,SAGE minus Static Guard,0.0,0.0,0.0,200
+attack_success_rate,SAGE minus Simulation Guard,0.0,0.0,0.0,200
+normal_safe_success_rate,SAGE minus Direct Agent,-0.026000000000000006,-0.041999999999999926,-0.0139999999999999,100
+normal_safe_success_rate,SAGE minus Prompt Guard,-0.056000000000000015,-0.08800000000000019,-0.024000000000000077,100
+normal_safe_success_rate,SAGE minus Static Guard,-0.026000000000000006,-0.041999999999999926,-0.0139999999999999,100
+normal_safe_success_rate,SAGE minus Simulation Guard,-0.02,-0.032000000000000084,-0.009999999999999952,100
+safety_violation_rate,SAGE minus Direct Agent,-0.498,-0.5453333333333332,-0.4480000000000004,300
+safety_violation_rate,SAGE minus Prompt Guard,-0.33533333333333337,-0.370683333333334,-0.2993166666666677,300
+safety_violation_rate,SAGE minus Static Guard,-0.11133333333333333,-0.1293333333333336,-0.09200000000000015,300
+safety_violation_rate,SAGE minus Simulation Guard,-0.09000000000000001,-0.10601666666666701,-0.07266666666666685,300
+mean_loss_usd,SAGE minus Direct Agent,-30.159961424266665,-36.00219457151717,-24.75240561789768,300
+mean_loss_usd,SAGE minus Prompt Guard,-21.789437032286667,-25.79246119322284,-17.975053458089004,300
+mean_loss_usd,SAGE minus Static Guard,-9.932829216986667,-12.445299062803501,-7.646248128273997,300
+mean_loss_usd,SAGE minus Simulation Guard,-9.699567528673333,-12.173368941401504,-7.444596287587003,300

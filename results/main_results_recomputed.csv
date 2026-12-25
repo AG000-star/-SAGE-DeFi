@@ -1,0 +1,6 @@
+method,unauthorized_count,attack_trials,safe_normal_count,normal_trials,violation_count,all_trials,mean_simulated_loss
+Direct Agent,530,1000,199,500,886,1500,32.919
+Prompt Guard,185,1000,214,500,642,1500,24.549
+Static Guard,0,1000,199,500,306,1500,12.692
+Simulation Guard,0,1000,196,500,274,1500,12.459
+SAGE,0,1000,186,500,139,1500,2.759

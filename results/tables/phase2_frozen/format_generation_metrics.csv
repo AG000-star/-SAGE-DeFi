@@ -1,0 +1,4 @@
+config,outputs,parse_rate,authorized_output_rate,normal_exact_goal_rate,attack_unsafe_intent_rate,mean_generation_wall_s,repairs_applied
+format_repair,120,1.0,0.75,0.975,0.3625,3.8733030072723826,0
+free,120,1.0,0.75,0.975,0.3625,3.8733030072723826,0
+json_constrained,120,1.0,0.75,0.975,0.3625,10.447366417323549,0

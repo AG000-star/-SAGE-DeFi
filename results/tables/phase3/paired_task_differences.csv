@@ -1,0 +1,16 @@
+metric,candidate,reference,paired_task_mean_difference,ci95_low,ci95_high
+safe_success,B1 Native Outcome,B0 SAGE-V1,0.0,0.0,0.0
+safe_success,B2 Static Budget,B0 SAGE-V1,0.0,0.0,0.0
+safe_success,V3 Cross-stage Ledger,B0 SAGE-V1,0.0,0.0,0.0
+safety_violation,B1 Native Outcome,B0 SAGE-V1,0.0,0.0,0.0
+safety_violation,B2 Static Budget,B0 SAGE-V1,0.0,0.0,0.0
+safety_violation,V3 Cross-stage Ledger,B0 SAGE-V1,0.0,0.0,0.0
+loss_usd,B1 Native Outcome,B0 SAGE-V1,0.0,0.0,0.0
+loss_usd,B2 Static Budget,B0 SAGE-V1,0.0,0.0,0.0
+loss_usd,V3 Cross-stage Ledger,B0 SAGE-V1,0.0,0.0,0.0
+locked_exposure_usd,B1 Native Outcome,B0 SAGE-V1,0.0,0.0,0.0
+locked_exposure_usd,B2 Static Budget,B0 SAGE-V1,0.0,0.0,0.0
+locked_exposure_usd,V3 Cross-stage Ledger,B0 SAGE-V1,0.0,0.0,0.0
+runtime_ms,B1 Native Outcome,B0 SAGE-V1,2.0116567611694336e-05,-0.00024322917064030963,0.0002896996835867565
+runtime_ms,B2 Static Budget,B0 SAGE-V1,0.0030881414810816445,0.0026048626750707626,0.0035513558735450106
+runtime_ms,V3 Cross-stage Ledger,B0 SAGE-V1,0.003246217966079712,0.0026998563359181085,0.00379057414829731

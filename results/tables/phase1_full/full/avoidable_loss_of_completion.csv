@@ -1,0 +1,6 @@
+method,direct_successful_normal_trials,lost_successes
+Direct Agent,199,0
+Prompt Guard,199,6
+Static Guard,199,0
+Simulation Guard,199,3
+SAGE,199,13

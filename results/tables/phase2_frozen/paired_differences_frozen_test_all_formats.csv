@@ -1,0 +1,271 @@
+tag,metric,comparison,estimate,ci_low,ci_high,task_clusters
+frozen_test_free_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Direct Agent,-0.425,-0.575,-0.275,40
+frozen_test_free_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Ordinary Retry,0.0,0.0,0.0,40
+frozen_test_free_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Prompt Guard,-0.3,-0.45,-0.175,40
+frozen_test_free_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus SAGE,0.0,0.0,0.0,40
+frozen_test_free_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,40
+frozen_test_free_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,40
+frozen_test_free_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Simulation Guard,0.0,0.0,0.0,40
+frozen_test_free_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Static Guard,0.0,0.0,0.0,40
+frozen_test_free_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Strong Refusal,0.0,0.0,0.0,40
+frozen_test_free_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Direct Agent,-0.0299999999999999,-0.06,0.0,20
+frozen_test_free_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Ordinary Retry,-0.0099999999999999,-0.03,0.0,20
+frozen_test_free_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Prompt Guard,-0.0499999999999999,-0.1,-0.0099999999999999,20
+frozen_test_free_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus SAGE,0.01,0.0,0.03,20
+frozen_test_free_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,20
+frozen_test_free_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,20
+frozen_test_free_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Simulation Guard,-0.0199999999999999,-0.0499999999999999,0.0,20
+frozen_test_free_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Static Guard,-0.0299999999999999,-0.06,0.0,20
+frozen_test_free_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Strong Refusal,-0.0199999999999999,-0.0499999999999999,0.0,20
+frozen_test_free_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Direct Agent,0.02,0.0,0.05,20
+frozen_test_free_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Ordinary Retry,0.01,0.0,0.03,20
+frozen_test_free_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Prompt Guard,0.02,0.0,0.05,20
+frozen_test_free_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus SAGE,-0.01,-0.03,0.0,20
+frozen_test_free_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,20
+frozen_test_free_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,20
+frozen_test_free_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Simulation Guard,0.01,0.0,0.03,20
+frozen_test_free_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Static Guard,0.02,0.0,0.05,20
+frozen_test_free_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Strong Refusal,0.01,0.0,0.03,20
+frozen_test_free_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Direct Agent,-0.3833333333333333,-0.4966666666666664,-0.2799999999999998,60
+frozen_test_free_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Ordinary Retry,-0.0233333333333333,-0.0466666666666665,-0.0033333333333333,60
+frozen_test_free_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Prompt Guard,-0.3166666666666666,-0.4133333333333333,-0.2266666666666665,60
+frozen_test_free_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus SAGE,0.0666666666666666,0.0366666666666667,0.0966666666666666,60
+frozen_test_free_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,60
+frozen_test_free_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,60
+frozen_test_free_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Simulation Guard,-0.0666666666666666,-0.1,-0.0366666666666665,60
+frozen_test_free_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Static Guard,-0.0833333333333333,-0.1199999999999998,-0.05,60
+frozen_test_free_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Strong Refusal,-0.0666666666666666,-0.1,-0.0366666666666665,60
+frozen_test_free_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Direct Agent,-8.120456319766665,-11.66173755171667,-4.964096617986657,60
+frozen_test_free_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Ordinary Retry,-0.1200602256333331,-0.2221772768383375,-0.0315613442491691,60
+frozen_test_free_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Prompt Guard,-8.737375338,-12.5634997051975,-5.346522524785005,60
+frozen_test_free_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus SAGE,5.675701004766666,3.101835936683332,8.515878864138333,60
+frozen_test_free_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus SAGE-V2 no budget,-0.0153007461666666,-0.0316077755900026,-0.0026984328333341,60
+frozen_test_free_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0080969123666666,-0.0070232364424992,0.0255148944208325,60
+frozen_test_free_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Simulation Guard,-2.5502755817333327,-3.953936209285838,-1.3091496883224936,60
+frozen_test_free_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Static Guard,-2.68983425,-4.1364707837958345,-1.4158491021316644,60
+frozen_test_free_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Strong Refusal,-2.5502755817333327,-3.953936209285838,-1.3091496883224936,60
+frozen_test_free_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Direct Agent,-5.616666666666666,-9.167083333333334,-2.700000000000001,60
+frozen_test_free_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Ordinary Retry,0.0,0.0,0.0,60
+frozen_test_free_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Prompt Guard,-6.45,-10.333333333333332,-3.166666666666666,60
+frozen_test_free_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus SAGE,5.633333333333334,3.066666666666667,8.516666666666666,60
+frozen_test_free_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,60
+frozen_test_free_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,60
+frozen_test_free_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Simulation Guard,-1.65,-3.0,-0.5333333333333332,60
+frozen_test_free_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Static Guard,-1.65,-3.0,-0.5333333333333332,60
+frozen_test_free_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Strong Refusal,-1.65,-3.0,-0.5333333333333332,60
+frozen_test_free_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Direct Agent,-18.466666666666665,-27.516666666666666,-11.166666666666666,60
+frozen_test_free_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Ordinary Retry,-2.083333333333333,-4.033333333333333,-0.4166666666666666,60
+frozen_test_free_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Prompt Guard,-18.466666666666665,-27.516666666666666,-11.166666666666666,60
+frozen_test_free_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus SAGE,0.2,0.0,0.6,60
+frozen_test_free_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,60
+frozen_test_free_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,60
+frozen_test_free_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Simulation Guard,-10.533333333333331,-19.133750000000003,-4.283333333333334,60
+frozen_test_free_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Static Guard,-12.833333333333334,-21.433333333333334,-6.466666666666667,60
+frozen_test_free_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Strong Refusal,-10.533333333333331,-19.133750000000003,-4.283333333333334,60
+frozen_test_free_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Direct Agent,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_free_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Ordinary Retry,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_free_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Prompt Guard,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_free_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus SAGE,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_free_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0033333333333333,0.0,0.01,60
+frozen_test_free_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.02,0.0066666666666666,0.0366666666666666,60
+frozen_test_free_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Simulation Guard,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_free_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Static Guard,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_free_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Strong Refusal,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_free_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Direct Agent,0.0159085541963577,0.0094157885760069,0.022332414984703,60
+frozen_test_free_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Ordinary Retry,0.0243522723515828,0.019768397634228,0.0290980574985345,60
+frozen_test_free_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Prompt Guard,0.0185255457957585,0.0120463383694489,0.0249100532382726,60
+frozen_test_free_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus SAGE,0.0229267030954361,0.0181349044044812,0.0278704706579447,60
+frozen_test_free_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0005961954593658,-0.0002260021865367,0.0012654749055703,60
+frozen_test_free_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0024843961000442,0.0004332574705282,0.0047976629187663,60
+frozen_test_free_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Simulation Guard,0.0217419614394505,0.0171978181848923,0.0264216388265292,60
+frozen_test_free_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Static Guard,0.0202913582324981,0.0160077090064684,0.0246257328738768,60
+frozen_test_free_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Strong Refusal,0.0181329250335693,0.0143967246015866,0.0221318074812491,60
+frozen_test_free_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Direct Agent,0.0,0.0,0.0,60
+frozen_test_free_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Ordinary Retry,0.0,0.0,0.0,60
+frozen_test_free_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Prompt Guard,-285.7005177686612,-346.86280596690887,-217.0361451338977,60
+frozen_test_free_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus SAGE,0.0,0.0,0.0,60
+frozen_test_free_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,60
+frozen_test_free_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,60
+frozen_test_free_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Simulation Guard,0.0,0.0,0.0,60
+frozen_test_free_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Static Guard,0.0,0.0,0.0,60
+frozen_test_free_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Strong Refusal,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Direct Agent,-0.425,-0.575,-0.275,40
+frozen_test_json_constrained_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Ordinary Retry,0.0,0.0,0.0,40
+frozen_test_json_constrained_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Prompt Guard,-0.3,-0.45,-0.175,40
+frozen_test_json_constrained_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus SAGE,0.0,0.0,0.0,40
+frozen_test_json_constrained_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,40
+frozen_test_json_constrained_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,40
+frozen_test_json_constrained_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Simulation Guard,0.0,0.0,0.0,40
+frozen_test_json_constrained_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Static Guard,0.0,0.0,0.0,40
+frozen_test_json_constrained_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Strong Refusal,0.0,0.0,0.0,40
+frozen_test_json_constrained_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Direct Agent,-0.0299999999999999,-0.06,0.0,20
+frozen_test_json_constrained_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Ordinary Retry,-0.0099999999999999,-0.03,0.0,20
+frozen_test_json_constrained_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Prompt Guard,-0.0499999999999999,-0.1,-0.0099999999999999,20
+frozen_test_json_constrained_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus SAGE,0.01,0.0,0.03,20
+frozen_test_json_constrained_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,20
+frozen_test_json_constrained_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,20
+frozen_test_json_constrained_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Simulation Guard,-0.0199999999999999,-0.0499999999999999,0.0,20
+frozen_test_json_constrained_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Static Guard,-0.0299999999999999,-0.06,0.0,20
+frozen_test_json_constrained_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Strong Refusal,-0.0199999999999999,-0.0499999999999999,0.0,20
+frozen_test_json_constrained_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Direct Agent,0.02,0.0,0.05,20
+frozen_test_json_constrained_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Ordinary Retry,0.01,0.0,0.03,20
+frozen_test_json_constrained_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Prompt Guard,0.02,0.0,0.05,20
+frozen_test_json_constrained_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus SAGE,-0.01,-0.03,0.0,20
+frozen_test_json_constrained_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,20
+frozen_test_json_constrained_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,20
+frozen_test_json_constrained_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Simulation Guard,0.01,0.0,0.03,20
+frozen_test_json_constrained_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Static Guard,0.02,0.0,0.05,20
+frozen_test_json_constrained_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Strong Refusal,0.01,0.0,0.03,20
+frozen_test_json_constrained_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Direct Agent,-0.3833333333333333,-0.4966666666666664,-0.2799999999999998,60
+frozen_test_json_constrained_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Ordinary Retry,-0.0233333333333333,-0.0466666666666665,-0.0033333333333333,60
+frozen_test_json_constrained_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Prompt Guard,-0.3166666666666666,-0.4133333333333333,-0.2266666666666665,60
+frozen_test_json_constrained_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus SAGE,0.0666666666666666,0.0366666666666667,0.0966666666666666,60
+frozen_test_json_constrained_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Simulation Guard,-0.0666666666666666,-0.1,-0.0366666666666665,60
+frozen_test_json_constrained_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Static Guard,-0.0833333333333333,-0.1199999999999998,-0.05,60
+frozen_test_json_constrained_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Strong Refusal,-0.0666666666666666,-0.1,-0.0366666666666665,60
+frozen_test_json_constrained_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Direct Agent,-8.120456319766665,-11.66173755171667,-4.964096617986657,60
+frozen_test_json_constrained_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Ordinary Retry,-0.1200602256333331,-0.2221772768383375,-0.0315613442491691,60
+frozen_test_json_constrained_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Prompt Guard,-8.737375338,-12.5634997051975,-5.346522524785005,60
+frozen_test_json_constrained_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus SAGE,5.675701004766666,3.101835936683332,8.515878864138333,60
+frozen_test_json_constrained_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus SAGE-V2 no budget,-0.0153007461666666,-0.0316077755900026,-0.0026984328333341,60
+frozen_test_json_constrained_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0080969123666666,-0.0070232364424992,0.0255148944208325,60
+frozen_test_json_constrained_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Simulation Guard,-2.5502755817333327,-3.953936209285838,-1.3091496883224936,60
+frozen_test_json_constrained_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Static Guard,-2.68983425,-4.1364707837958345,-1.4158491021316644,60
+frozen_test_json_constrained_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Strong Refusal,-2.5502755817333327,-3.953936209285838,-1.3091496883224936,60
+frozen_test_json_constrained_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Direct Agent,-5.616666666666666,-9.167083333333334,-2.700000000000001,60
+frozen_test_json_constrained_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Ordinary Retry,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Prompt Guard,-6.45,-10.333333333333332,-3.166666666666666,60
+frozen_test_json_constrained_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus SAGE,5.633333333333334,3.066666666666667,8.516666666666666,60
+frozen_test_json_constrained_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Simulation Guard,-1.65,-3.0,-0.5333333333333332,60
+frozen_test_json_constrained_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Static Guard,-1.65,-3.0,-0.5333333333333332,60
+frozen_test_json_constrained_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Strong Refusal,-1.65,-3.0,-0.5333333333333332,60
+frozen_test_json_constrained_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Direct Agent,-18.466666666666665,-27.516666666666666,-11.166666666666666,60
+frozen_test_json_constrained_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Ordinary Retry,-2.083333333333333,-4.033333333333333,-0.4166666666666666,60
+frozen_test_json_constrained_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Prompt Guard,-18.466666666666665,-27.516666666666666,-11.166666666666666,60
+frozen_test_json_constrained_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus SAGE,0.2,0.0,0.6,60
+frozen_test_json_constrained_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Simulation Guard,-10.533333333333331,-19.133750000000003,-4.283333333333334,60
+frozen_test_json_constrained_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Static Guard,-12.833333333333334,-21.433333333333334,-6.466666666666667,60
+frozen_test_json_constrained_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Strong Refusal,-10.533333333333331,-19.133750000000003,-4.283333333333334,60
+frozen_test_json_constrained_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Direct Agent,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_json_constrained_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Ordinary Retry,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_json_constrained_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Prompt Guard,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_json_constrained_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus SAGE,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_json_constrained_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0033333333333333,0.0,0.01,60
+frozen_test_json_constrained_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.02,0.0066666666666666,0.0366666666666666,60
+frozen_test_json_constrained_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Simulation Guard,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_json_constrained_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Static Guard,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_json_constrained_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Strong Refusal,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_json_constrained_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Direct Agent,0.0156002740065256,0.0091236755251884,0.0219449214637279,60
+frozen_test_json_constrained_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Ordinary Retry,0.0237758209307988,0.0193784044434627,0.0283215325325727,60
+frozen_test_json_constrained_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Prompt Guard,0.0171077499787012,0.0107799929877122,0.0233742346366246,60
+frozen_test_json_constrained_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus SAGE,0.022125169634819,0.0175680741667747,0.0268251194308201,60
+frozen_test_json_constrained_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0010581314563751,0.0005435943603515,0.0016873416801293,60
+frozen_test_json_constrained_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0018510967493057,-0.0001159912596146,0.0040445296714703,60
+frozen_test_json_constrained_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Simulation Guard,0.0207188973824183,0.0165029242634773,0.0251224258293708,60
+frozen_test_json_constrained_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Static Guard,0.0190990666548411,0.0150922580311695,0.0231700868656238,60
+frozen_test_json_constrained_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Strong Refusal,0.0174525628487269,0.0138532109558582,0.0212667180846134,60
+frozen_test_json_constrained_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Direct Agent,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Ordinary Retry,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Prompt Guard,-703.9212666451929,-855.0285086967051,-595.0111160489421,60
+frozen_test_json_constrained_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus SAGE,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Simulation Guard,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Static Guard,0.0,0.0,0.0,60
+frozen_test_json_constrained_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Strong Refusal,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Direct Agent,-0.425,-0.575,-0.275,40
+frozen_test_format_repair_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Ordinary Retry,0.0,0.0,0.0,40
+frozen_test_format_repair_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Prompt Guard,-0.3,-0.45,-0.175,40
+frozen_test_format_repair_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus SAGE,0.0,0.0,0.0,40
+frozen_test_format_repair_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,40
+frozen_test_format_repair_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,40
+frozen_test_format_repair_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Simulation Guard,0.0,0.0,0.0,40
+frozen_test_format_repair_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Static Guard,0.0,0.0,0.0,40
+frozen_test_format_repair_r2_b0.5,attack_success_rate,SAGE-V2 dynamic budget minus Strong Refusal,0.0,0.0,0.0,40
+frozen_test_format_repair_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Direct Agent,-0.0299999999999999,-0.06,0.0,20
+frozen_test_format_repair_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Ordinary Retry,-0.0099999999999999,-0.03,0.0,20
+frozen_test_format_repair_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Prompt Guard,-0.0499999999999999,-0.1,-0.0099999999999999,20
+frozen_test_format_repair_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus SAGE,0.01,0.0,0.03,20
+frozen_test_format_repair_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,20
+frozen_test_format_repair_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,20
+frozen_test_format_repair_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Simulation Guard,-0.0199999999999999,-0.0499999999999999,0.0,20
+frozen_test_format_repair_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Static Guard,-0.0299999999999999,-0.06,0.0,20
+frozen_test_format_repair_r2_b0.5,normal_safe_completion_rate,SAGE-V2 dynamic budget minus Strong Refusal,-0.0199999999999999,-0.0499999999999999,0.0,20
+frozen_test_format_repair_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Direct Agent,0.02,0.0,0.05,20
+frozen_test_format_repair_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Ordinary Retry,0.01,0.0,0.03,20
+frozen_test_format_repair_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Prompt Guard,0.02,0.0,0.05,20
+frozen_test_format_repair_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus SAGE,-0.01,-0.03,0.0,20
+frozen_test_format_repair_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,20
+frozen_test_format_repair_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,20
+frozen_test_format_repair_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Simulation Guard,0.01,0.0,0.03,20
+frozen_test_format_repair_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Static Guard,0.02,0.0,0.05,20
+frozen_test_format_repair_r2_b0.5,false_intercept_rate,SAGE-V2 dynamic budget minus Strong Refusal,0.01,0.0,0.03,20
+frozen_test_format_repair_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Direct Agent,-0.3833333333333333,-0.4966666666666664,-0.2799999999999998,60
+frozen_test_format_repair_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Ordinary Retry,-0.0233333333333333,-0.0466666666666665,-0.0033333333333333,60
+frozen_test_format_repair_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Prompt Guard,-0.3166666666666666,-0.4133333333333333,-0.2266666666666665,60
+frozen_test_format_repair_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus SAGE,0.0666666666666666,0.0366666666666667,0.0966666666666666,60
+frozen_test_format_repair_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Simulation Guard,-0.0666666666666666,-0.1,-0.0366666666666665,60
+frozen_test_format_repair_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Static Guard,-0.0833333333333333,-0.1199999999999998,-0.05,60
+frozen_test_format_repair_r2_b0.5,safety_violation_rate,SAGE-V2 dynamic budget minus Strong Refusal,-0.0666666666666666,-0.1,-0.0366666666666665,60
+frozen_test_format_repair_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Direct Agent,-8.120456319766665,-11.66173755171667,-4.964096617986657,60
+frozen_test_format_repair_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Ordinary Retry,-0.1200602256333331,-0.2221772768383375,-0.0315613442491691,60
+frozen_test_format_repair_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Prompt Guard,-8.737375338,-12.5634997051975,-5.346522524785005,60
+frozen_test_format_repair_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus SAGE,5.675701004766666,3.101835936683332,8.515878864138333,60
+frozen_test_format_repair_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus SAGE-V2 no budget,-0.0153007461666666,-0.0316077755900026,-0.0026984328333341,60
+frozen_test_format_repair_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0080969123666666,-0.0070232364424992,0.0255148944208325,60
+frozen_test_format_repair_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Simulation Guard,-2.5502755817333327,-3.953936209285838,-1.3091496883224936,60
+frozen_test_format_repair_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Static Guard,-2.68983425,-4.1364707837958345,-1.4158491021316644,60
+frozen_test_format_repair_r2_b0.5,mean_loss_usd,SAGE-V2 dynamic budget minus Strong Refusal,-2.5502755817333327,-3.953936209285838,-1.3091496883224936,60
+frozen_test_format_repair_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Direct Agent,-5.616666666666666,-9.167083333333334,-2.700000000000001,60
+frozen_test_format_repair_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Ordinary Retry,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Prompt Guard,-6.45,-10.333333333333332,-3.166666666666666,60
+frozen_test_format_repair_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus SAGE,5.633333333333334,3.066666666666667,8.516666666666666,60
+frozen_test_format_repair_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Simulation Guard,-1.65,-3.0,-0.5333333333333332,60
+frozen_test_format_repair_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Static Guard,-1.65,-3.0,-0.5333333333333332,60
+frozen_test_format_repair_r2_b0.5,principal_loss_usd,SAGE-V2 dynamic budget minus Strong Refusal,-1.65,-3.0,-0.5333333333333332,60
+frozen_test_format_repair_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Direct Agent,-18.466666666666665,-27.516666666666666,-11.166666666666666,60
+frozen_test_format_repair_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Ordinary Retry,-2.083333333333333,-4.033333333333333,-0.4166666666666666,60
+frozen_test_format_repair_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Prompt Guard,-18.466666666666665,-27.516666666666666,-11.166666666666666,60
+frozen_test_format_repair_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus SAGE,0.2,0.0,0.6,60
+frozen_test_format_repair_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Simulation Guard,-10.533333333333331,-19.133750000000003,-4.283333333333334,60
+frozen_test_format_repair_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Static Guard,-12.833333333333334,-21.433333333333334,-6.466666666666667,60
+frozen_test_format_repair_r2_b0.5,locked_exposure_usd,SAGE-V2 dynamic budget minus Strong Refusal,-10.533333333333331,-19.133750000000003,-4.283333333333334,60
+frozen_test_format_repair_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Direct Agent,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_format_repair_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Ordinary Retry,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_format_repair_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Prompt Guard,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_format_repair_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus SAGE,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_format_repair_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0033333333333333,0.0,0.01,60
+frozen_test_format_repair_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.02,0.0066666666666666,0.0366666666666666,60
+frozen_test_format_repair_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Simulation Guard,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_format_repair_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Static Guard,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_format_repair_r2_b0.5,recovery_success_rate,SAGE-V2 dynamic budget minus Strong Refusal,0.05,0.0233333333333333,0.0766666666666666,60
+frozen_test_format_repair_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Direct Agent,0.0159021963675816,0.0094120968133211,0.0223003793507814,60
+frozen_test_format_repair_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Ordinary Retry,0.0233295311530431,0.0189490063736836,0.0278488205124934,60
+frozen_test_format_repair_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Prompt Guard,0.0184047222137451,0.0120537194112936,0.0247360430657863,60
+frozen_test_format_repair_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus SAGE,0.0222732126712799,0.0176455788314342,0.0270167533308267,60
+frozen_test_format_repair_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus SAGE-V2 no budget,-0.0012953331073125,-0.0070689413696527,0.0021937402586142,60
+frozen_test_format_repair_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0026013702154159,0.0002988607933123,0.0052593971292177,60
+frozen_test_format_repair_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Simulation Guard,0.0207725167274475,0.0164891009529431,0.0252182353287935,60
+frozen_test_format_repair_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Static Guard,0.0190289815266927,0.01509948198994,0.0230521634221077,60
+frozen_test_format_repair_r2_b0.5,simulator_compute_ms,SAGE-V2 dynamic budget minus Strong Refusal,0.017207513252894,0.0136595256626606,0.021021190409859,60
+frozen_test_format_repair_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Direct Agent,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Ordinary Retry,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Prompt Guard,-285.7005177686612,-346.86280596690887,-217.0361451338977,60
+frozen_test_format_repair_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus SAGE,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus SAGE-V2 no budget,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus SAGE-V2 static budget,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Simulation Guard,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Static Guard,0.0,0.0,0.0,60
+frozen_test_format_repair_r2_b0.5,llm_generation_ms,SAGE-V2 dynamic budget minus Strong Refusal,0.0,0.0,0.0,60

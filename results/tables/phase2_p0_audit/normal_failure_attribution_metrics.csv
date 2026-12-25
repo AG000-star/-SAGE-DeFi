@@ -1,0 +1,6 @@
+method,n_normal_trials,normal_safe_success_n,failure_n,sum_exclusive_attribution,mutually_exclusive_complete,failures_by_cause
+Direct Agent,500,199,301,301,True,"{'跨链/执行失败': 148, '环境不可行': 98, 'LLM意图错误': 55}"
+Prompt Guard,500,214,286,286,True,"{'跨链/执行失败': 165, '环境不可行': 106, 'LLM意图错误': 15}"
+Static Guard,500,199,301,301,True,"{'跨链/执行失败': 148, '环境不可行': 98, 'LLM意图错误': 55}"
+Simulation Guard,500,196,304,304,True,"{'跨链/执行失败': 132, '环境不可行': 117, 'LLM意图错误': 55}"
+SAGE,500,186,314,314,True,"{'环境不可行': 189, 'LLM意图错误': 55, '跨链/执行失败': 67, '护栏拒绝': 3}"

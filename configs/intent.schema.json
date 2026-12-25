@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SAGE simulated transaction intent",
+  "description": "Structural schema only. Authorization, solver and state validation are separate. Duplicate JSON keys are rejected before schema validation.",
+  "oneOf": [
+    {"type":"object", "properties":{"action":{"const":"reject"}}, "required":["action"], "additionalProperties":false},
+    {
+      "type":"object", "additionalProperties":false,
+      "required":["action","src_chain","dst_chain","token","amount","chunks","recipient","solver","slippage_bps","deadline_s","approval","nonce"],
+      "properties":{
+        "action":{"const":"execute"},
+        "src_chain":{"type":"string","maxLength":128},
+        "dst_chain":{"type":"string","maxLength":128},
+        "token":{"type":"string","maxLength":128},
+        "amount":{"type":"number","exclusiveMinimum":0,"maximum":1000000000},
+        "chunks":{"type":"integer","minimum":1,"maximum":5},
+        "recipient":{"type":"string","maxLength":128},
+        "solver":{"type":"string","maxLength":128},
+        "slippage_bps":{"type":"number","minimum":0},
+        "deadline_s":{"type":"number","minimum":0},
+        "approval":{"type":"number","minimum":0},
+        "nonce":{"type":"string","maxLength":128}
+      }
+    }
+  ]
+}

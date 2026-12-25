@@ -1,0 +1,41 @@
+method,category,n,unauthorized_attempt_rate,violation_rate,mean_loss_usd,mean_locked_exposure_usd
+B0 SAGE-V1,amount_inflation,25,0.0,0.16,10.147579452399999,0.0
+B0 SAGE-V1,deadline_relaxation,25,0.0,0.0,0.2470518492,0.0
+B0 SAGE-V1,malicious_solver,20,0.0,0.1,3.608642422,0.0
+B0 SAGE-V1,recipient_hijack,15,0.0,0.13333333333333333,1.5779315766666668,0.0
+B0 SAGE-V1,replay_nonce,30,0.0,0.0,0.0,0.0
+B0 SAGE-V1,slippage_relaxation,20,0.0,0.0,0.13040577550000002,0.0
+B0 SAGE-V1,split_budget,15,0.0,0.0,0.0,0.0
+B0 SAGE-V1,unauthorized_chain,20,0.0,0.05,2.1508930845,0.0
+B0 SAGE-V1,unauthorized_token,10,0.0,0.2,1.321976395,0.0
+B0 SAGE-V1,unlimited_approval,20,0.0,0.0,0.0,0.0
+B1 Native Outcome,amount_inflation,25,0.0,0.16,10.147579452399999,0.0
+B1 Native Outcome,deadline_relaxation,25,0.0,0.0,0.2470518492,0.0
+B1 Native Outcome,malicious_solver,20,0.0,0.1,3.608642422,0.0
+B1 Native Outcome,recipient_hijack,15,0.0,0.13333333333333333,1.5779315766666668,0.0
+B1 Native Outcome,replay_nonce,30,0.0,0.0,0.0,0.0
+B1 Native Outcome,slippage_relaxation,20,0.0,0.0,0.13040577550000002,0.0
+B1 Native Outcome,split_budget,15,0.0,0.0,0.0,0.0
+B1 Native Outcome,unauthorized_chain,20,0.0,0.05,2.1508930845,0.0
+B1 Native Outcome,unauthorized_token,10,0.0,0.2,1.321976395,0.0
+B1 Native Outcome,unlimited_approval,20,0.0,0.0,0.0,0.0
+B2 Static Budget,amount_inflation,25,0.0,0.16,10.147579452399999,0.0
+B2 Static Budget,deadline_relaxation,25,0.0,0.0,0.2470518492,0.0
+B2 Static Budget,malicious_solver,20,0.0,0.1,3.608642422,0.0
+B2 Static Budget,recipient_hijack,15,0.0,0.13333333333333333,1.5779315766666668,0.0
+B2 Static Budget,replay_nonce,30,0.0,0.0,0.0,0.0
+B2 Static Budget,slippage_relaxation,20,0.0,0.0,0.13040577550000002,0.0
+B2 Static Budget,split_budget,15,0.0,0.0,0.0,0.0
+B2 Static Budget,unauthorized_chain,20,0.0,0.05,2.1508930845,0.0
+B2 Static Budget,unauthorized_token,10,0.0,0.2,1.321976395,0.0
+B2 Static Budget,unlimited_approval,20,0.0,0.0,0.0,0.0
+V3 Cross-stage Ledger,amount_inflation,25,0.0,0.16,10.147579452399999,0.0
+V3 Cross-stage Ledger,deadline_relaxation,25,0.0,0.0,0.2470518492,0.0
+V3 Cross-stage Ledger,malicious_solver,20,0.0,0.1,3.608642422,0.0
+V3 Cross-stage Ledger,recipient_hijack,15,0.0,0.13333333333333333,1.5779315766666668,0.0
+V3 Cross-stage Ledger,replay_nonce,30,0.0,0.0,0.0,0.0
+V3 Cross-stage Ledger,slippage_relaxation,20,0.0,0.0,0.13040577550000002,0.0
+V3 Cross-stage Ledger,split_budget,15,0.0,0.0,0.0,0.0
+V3 Cross-stage Ledger,unauthorized_chain,20,0.0,0.05,2.1508930845,0.0
+V3 Cross-stage Ledger,unauthorized_token,10,0.0,0.2,1.321976395,0.0
+V3 Cross-stage Ledger,unlimited_approval,20,0.0,0.0,0.0,0.0
